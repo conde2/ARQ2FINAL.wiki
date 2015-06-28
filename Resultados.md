@@ -44,7 +44,7 @@ Processador: Intel(R) Core(TM) i7-3537U CPU @ 2.00GHz 2.00GHz<br>
 Memória (RAM) 8,00GB (utilizável 7,87GB)<br>
 Tipo do sistema: Windows 7 Ultimate 64 Bits<br>
 
-<img src="http://i.imgur.com/5tWB2Xd.png"></img>
+<img src="http://i.imgur.com/NtQ2TWY.png"></img>
 
 <br>
 Podemos concluir portanto que a versão Paralela ficou levemente mais rápida que as outras versões, e portanto obtivemos um bom resultado.
