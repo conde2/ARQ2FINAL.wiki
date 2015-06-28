@@ -11,7 +11,7 @@ programação Assembly, paralela nas arquitetura x86-64.<br> <br>
 
 
 **Recursos:** <br>
-Para estudar e explorar temas aançados na programação assembly utilizamos o algoritmo de Mandelbrot, Link (https://github.com/menotti/arq2asm/blob/master/pbm/mandelbrot.c), a partir dele foram feitas modificações para implementação de alguns temas abordados. <br> <br>
+Para estudar e explorar temas avançados na programação assembly utilizamos o algoritmo de Mandelbrot, Link (https://github.com/menotti/arq2asm/blob/master/pbm/mandelbrot.c), a partir dele foram feitas modificações para implementação de alguns temas abordados. <br> <br>
 
 **Temas abordados:**
 * Acelerar o algoritmo por meio de instruções SIMD usando inline assembly;
