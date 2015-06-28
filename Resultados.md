@@ -33,7 +33,7 @@ Para comparação de desempenho, foram coletados 3 valores de tempo de execuçã
     <td>Média:</td>
     <td>81.646</td>		
     <td>85.844</td>
-    <td>86.846</td>
+    <td>80.846</td>
   </tr>
 </table>
 
