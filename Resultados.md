@@ -47,4 +47,4 @@ Tipo do sistema: Windows 7 Ultimate 64 Bits<br>
 <img src="http://i.imgur.com/5tWB2Xd.png"></img>
 
 <br>
-Podemos concluir portanto que a versão Paralela ficou 
+Podemos concluir portanto que a versão Paralela ficou levemente mais rápida que as outras versões, e portanto obtivemos um bom resultado.
